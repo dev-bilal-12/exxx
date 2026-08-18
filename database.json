@@ -1,0 +1,33 @@
+{
+  "users": [
+    {
+      "id": 1787072801510.299,
+      "name": "Bilal Samad",
+      "username": "bilalsamadhbdesigners",
+      "email": "bilal@hbdesigners.com",
+      "phone": "+92 300 1234567",
+      "designation": "Admin",
+      "password": "hbdesigners2025bilal",
+      "role": "admin",
+      "joined": "2026-08-18T17:06:41.510Z",
+      "status": "active",
+      "avatar": ""
+    },
+    {
+      "id": 1787072801513.0967,
+      "name": "Huzaifa Shahid",
+      "username": "huzaifashahidhbdesigners",
+      "email": "uzaifashahid207@gmail.com",
+      "phone": "03193310554",
+      "designation": "Admin",
+      "password": "hbdesigners2025huzaifa",
+      "role": "admin",
+      "joined": "2026-08-18T17:06:41.514Z",
+      "status": "active",
+      "avatar": ""
+    }
+  ],
+  "reports": [],
+  "attendance": [],
+  "activity": []
+}

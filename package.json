@@ -1,0 +1,13 @@
+{
+  "name": "hb-designers-admin",
+  "version": "1.0.0",
+  "description": "HB Designers Team Management Portal",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
